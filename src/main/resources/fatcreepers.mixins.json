@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "package": "com.fatcreepers.mixin",
+  "compatibilityLevel": "${java}",
+  "mixins": [
+    "CreeperAccessor",
+    "CreeperMixin",
+    "ExampleMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

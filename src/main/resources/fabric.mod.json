@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "${id}",
+  "version": "${version}",
+  "name": "${name}",
+  "description": "adds fat creepers and burgers!",
+  "authors": [
+    "sthreexmxster"
+  ],
+  "contact": {
+    "homepage": "https://modrinth.com/mod/fatcreepers",
+    "sources": "https://github.com/cohabitant1337/fatcreepers"
+  },
+  "license": "CC0-1.0",
+  "icon": "assets/fatcreepers/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.fatcreepers.FatCreepersFabric"
+    ],
+    "client": [
+      "com.fatcreepers.FatCreepersFabricClient"
+    ]
+  },
+  "mixins": [
+    "fatcreepers.mixins.json"
+  ],
+  "accessWidener": "fatcreepers.ct",
+  "depends": {
+    "fabricloader": ">=${loader}",
+    "minecraft": "${minecraft}"
+  }
+}
